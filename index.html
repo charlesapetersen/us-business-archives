@@ -2291,7 +2291,7 @@
  });
  }
 
- var modes = [].slice.call(document.querySelectorAll('.mode button[data-m]')), mapMode = 'cities';
+ var modes = [].slice.call(document.querySelectorAll('.map-toolbar .mode button[data-m]')), mapMode = 'cities';
  var kinds = [].slice.call(document.querySelectorAll('#kinds .kind'));
  kinds.forEach(function(b){ b.addEventListener('click', function(){
  kind = b.getAttribute('data-kind'); if (opst.slice(0, 2) === 'c:') opst = ''; run(); }); });
