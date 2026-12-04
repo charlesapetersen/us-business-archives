@@ -1,0 +1,896 @@
+﻿source,benchmark_year,metric,rank,company,sector_or_sic,value,in_explorer,collection_ids,notes
+Wardley (1999) Business History 41(4),1907,Employment,1,,Government / Postal,199904,No,,"Federal government agency (not a private corporation); records held at National Archives (NARA RG 28), outside private business archive scope of Explorer."
+Wardley (1999) Business History 41(4),1907,Employment,2,,Manufacturing / Industrial,168127,Yes,pitt:AIS-1991-06 | mnhs:990017351210104294 | erca:Acc-89-100,"Wardley prints 'United Steel Corporation' (typo for U.S. Steel). Matched to National-Duquesne Works Records (379 lf, Univ. of Pittsburgh) plus wholly owned subsidiaries Duluth, Missabe & Iron Range Railway (105 lf, MNHS) and U.S. Coal & Coke Co. (100 lf, Craft Memorial Library)."
+Wardley (1999) Business History 41(4),1907,Employment,3,,Railroads / Transport,110000,Yes,hagley:resource-905 | pasa:mg-286 | temple:SCRC416 | psu:01710 | nypl-penncentral:MssCol-2372 | harvard-baker:bak00358,"Six major public collections totaling >7,900 lf at Hagley (2,000 lf), PA State Archives (4,051 lf Penn Central), Temple (1,071 lf), Penn State (449 lf), NYPL (250 lf), and Harvard Baker (104.5 lf). Note Wardley p. 94 warns that Table 3 omits most other U.S. railroads due to data gaps."
+Wardley (1999) Business History 41(4),1907,Employment,4,,Utilities / Telecom,89661,No,,"Corporate archives held privately by AT&T Archives and History Center (Warren, NJ / San Antonio, TX). Explorer holds regional affiliate Southern New England Telephone Co. (uconn:snet-historical), which is not counted as AT&T parent."
+Wardley (1999) Business History 41(4),1907,Employment,5,,Manufacturing / Industrial,74000,No,,"Wardley prints 74,000 (likely a transcription error in Wardley for ~7,400 or ~4,000; retained as printed). Later merged into Minneapolis-Moline (1929). No qualifying public archive in Explorer."
+Wardley (1999) Business History 41(4),1907,Employment,6,,Manufacturing / Industrial,60000,No,,"Primary corporate holdings in GE Corporate Archives / miSci Schenectady (not in Explorer). Explorer holds Thomas Edison National Historical Park papers (edisonnati-thomasa:coll), which are not GE corporate archives."
+Wardley (1999) Business History 41(4),1907,Employment,7,,Manufacturing / Industrial,42879,Yes,whs:999465618902121 | uky:2008ms006,"International Harvester Company corporate archives central file (776 lf, 1819–1998, Wisconsin Historical Society), plus captive coal subsidiary Benham Coal Company Records (127 lf, Univ. of Kentucky)."
+Wardley (1999) Business History 41(4),1907,Employment,8,,Manufacturing / Industrial,35000,Yes,urn:taro:utexas.cah.00352,"ExxonMobil Historical Collection (969.9 lf, 1790–2014, UT Austin Briscoe Center) covering Standard Oil Trust / Standard Oil Co. (NJ) / Socony-Vacuum / Mobil."
+Wardley (1999) Business History 41(4),1907,Employment,9,,Manufacturing / Industrial,35000,No,,Smaller public holdings at Chicago History Museum and Newberry Library (< 50–100 lf threshold); not in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,10,,Manufacturing / Industrial,25000,Yes,umsl:B-3,"The ACF Industries Archival Collection (315 lf, Univ. of Missouri–St. Louis Mercantile Library)."
+Wardley (1999) Business History 41(4),1907,Employment,11,,Trade / Services,20000,No,,No qualifying public operational archive (≥ 50–100 lf) in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,12,,Manufacturing / Industrial,19103,Yes,newberry:case-pullman | pilot:pullman-standard-railroad-car-manufacturing-company-personnel-records-07a46b,"Pullman Company Records (2,132.3 lf, 1859–1982, Newberry Library) and Pullman-Standard Railroad Car Manufacturing Co. Personnel Records (68 lf, Calumet Regional Archives, IU Northwest)."
+Wardley (1999) Business History 41(4),1907,Employment,13,,Manufacturing / Industrial,18499,Yes,smu-degolyer:Mss-61,"Wardley Table 3 Note 1 identifies Burnham Williams & Co. as Baldwin Locomotive Works. Matched to Collection of Baldwin Locomotive Works Records (175 lf, 1856–1956, SMU DeGolyer Library)."
+Wardley (1999) Business History 41(4),1907,Employment,14,,Manufacturing / Industrial,16000,No,,No qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,15,,Manufacturing / Industrial,16000,Yes,hagley:early-dupont-company-records | hagley:dupont-0500-ii,E.I. du Pont de Nemours & Co. 19th-century (478.3 lf) and 20th-century (416.25 lf) corporate archives at Hagley Museum and Library.
+Wardley (1999) Business History 41(4),1907,Employment,16,,Manufacturing / Industrial,15000,No,,AT&T manufacturing subsidiary; records held privately in AT&T Archives (not in Explorer).
+Wardley (1999) Business History 41(4),1907,Employment,17,,Manufacturing / Industrial,15000,Yes,uakron:bf-goodrich-company-records,"B.F. Goodrich Company Records (354 lf, 1868–1990, University of Akron Archival Services)."
+Wardley (1999) Business History 41(4),1907,Employment,18,,Manufacturing / Industrial,12000,Yes,steelworks:cfi-steel-corporation-records,"CF&I Steel Corporation Records (5,100 lf, 1872–1993, Steelworks Center of the West)."
+Wardley (1999) Business History 41(4),1907,Employment,19,,Manufacturing / Industrial,10500,Yes,bmi:BethSteel-1978-2022 | pilot:bethlehem-steel-company-records-accession-1699-26f3b7,Bethlehem Steel collection at Baltimore Museum of Industry and Accession 1699 (75 lf) at Hagley Museum and Library.
+Wardley (1999) Business History 41(4),1907,Employment,20,,Manufacturing / Industrial,10000,Yes,pilot:westinghouse-electric-corporation-records-432998,"Westinghouse Electric Corporation Records (MSS 424, 100.5 lf, 1865–2000, Heinz History Center)."
+Wardley (1999) Business History 41(4),1907,Employment,21,,Manufacturing / Industrial,10000,No,,No qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,22,,Manufacturing / Industrial,9205,Yes,hart-cluett-museum:cluett-peabody-company-records,"Cluett, Peabody, and Company Records (350 lf, 1879–1982, Hart Cluett Museum, Troy, NY)."
+Wardley (1999) Business History 41(4),1907,Employment,23,,Manufacturing / Industrial,9000,No,,No qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,24,,Manufacturing / Industrial,9000,No,,No qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,25,,Manufacturing / Industrial,8000,No,,Acquired by Freeport-McMoRan (2007); no qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,26,,Manufacturing / Industrial,7900,No,,No qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,27,,Utilities / Telecom,7639,No,,Renamed Consolidated Edison (1936); no qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,28,,Manufacturing / Industrial,7000,No,,"Company-operated John Deere Archives (Moline, IL); not in Explorer."
+Wardley (1999) Business History 41(4),1907,Employment,29,,Trade / Services,7000,No,,Historical holdings split across Sears Corporate Archives and smaller public units; not in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,30,,Manufacturing / Industrial,6000,No,,NCR Archives held at Dayton History / Carillon Historical Park (not in Explorer).
+Wardley (1999) Business History 41(4),1907,Employment,31,,Manufacturing / Industrial,4500,No,,No qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,32,,Manufacturing / Industrial,3500,No,,Separate corporate entity from Westinghouse Electric & Mfg. Co.; no qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,33,,Manufacturing / Industrial,3500,Yes,uakron:goodyear-tire-rubber-company-records,"Goodyear Tire & Rubber Company Records (844 lf, 1898–1993, University of Akron Archival Services)."
+Wardley (1999) Business History 41(4),1907,Employment,34,,Manufacturing / Industrial,3000,No,,"Dayton, OH railcar manufacturer liquidated 1923; no qualifying public operational archive in Explorer."
+Wardley (1999) Business History 41(4),1907,Employment,35,,Trade / Services,3000,No,,Brooklyn department store (later Federated Department Stores / Macy's); no qualifying public archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,36,,Manufacturing / Industrial,2300,No,,Bond Bread manufacturer; no qualifying public operational archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,37,,Manufacturing / Industrial,2190,Yes,henryford:Acc-64-167-285 | henryford:RG-001,"Ford Motor Company executive archives donated in 1964 to The Henry Ford (Henry Ford Office Records 1,045 lf + Edsel B. Ford Office Papers 121 lf; consistent with Compustat crosswalk gvkey 004839)."
+Wardley (1999) Business History 41(4),1907,Employment,38,,Manufacturing / Industrial,1800,No,,"Wardley prints 'America Coal Products'. Renamed Barrett Co. (1916), merged into Allied Chemical & Dye Corp. (1920) -> AlliedSignal -> Honeywell (1999). Legacy Honeywell collection (mnhs:990017294430104294) is Minneapolis-Honeywell, not Allied Chemical/Barrett."
+Wardley (1999) Business History 41(4),1907,Employment,39,,Manufacturing / Industrial,1750,No,,Wardley prints 'Joseph & Feis'. Cleveland men's clothing manufacturer (Clothcraft); no qualifying public archive in Explorer.
+Wardley (1999) Business History 41(4),1907,Employment,40,,Manufacturing / Industrial,1500,No,,Baltimore men's clothing manufacturer; no qualifying public archive in Explorer.
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),1,U.S. Steel,"Iron, Steel, and Heavy Industrial",741,Yes,pitt:AIS-1991-06 | mnhs:990017351210104294 | erca:Acc-89-100,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),2,Standard Oil (New Jersey),Petroleum,390,Yes,urn:taro:utexas.cah.00352,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),3,Pullman,Mechanical Engineering,200,Yes,newberry:case-pullman | pilot:pullman-standard-railroad-car-manufacturing-company-personnel-records-07a46b,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),4,Anaconda Copper Mining,Nonferrous Metals and Other Mining,178,Yes,mths:MC169 | umt:Mss-057 | buttesilve-buttean:1986-001-BAP001 | uconn:1997-0996,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),5,General Electric,Electrical Engineering,174,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),6,Singer Manufacturing,Mechanical Engineering,173,Yes,whs:US-Mss-AI,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),7,American Tobacco,Branded Products,169,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),8,International Harvester,Mechanical Engineering,160,Yes,whs:999465618902121 | uky:2008ms006,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),9,Eastman Kodak,Branded Products,128,Yes,rochester:D.319 | university-kodakre:D-639,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),10,Armour & Co.,Branded Products,126,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),11,Utah Copper and Nevada Consolidated,Nonferrous Metals and Other Mining,116,Yes,uutah:ACCN-1440,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),12,American Sugar Refining,Branded Products,110,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),13,Westinghouse Air Brake,Mechanical Engineering,102,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),14,Phelps Dodge,Nonferrous Metals and Other Mining,95,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),15,American Smelting & Refining (ASARCO),Nonferrous Metals and Other Mining,92,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),16,Standard Oil (Indiana),Petroleum,88,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),17,U.S. Rubber,Branded Products,80,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),18,B.F. Goodrich,Branded Products,75,Yes,uakron:bf-goodrich-company-records,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),19,Swift & Co.,Branded Products,75,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),20,Standard Oil (New York),Petroleum,73,Yes,urn:taro:utexas.cah.00352,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),21,National Biscuit,Branded Products,72,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),22,Standard Oil (California),Petroleum,71,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),23,John Deere,Mechanical Engineering,70,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),24,E.I. du Pont de Nemours,Chemical,69,Yes,hagley:early-dupont-company-records | hagley:dupont-0500-ii | hagley:atlas-powder,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),25,Westinghouse Electric,Electrical Engineering,67,Yes,pilot:westinghouse-electric-corporation-records-432998,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),26,Ohio Oil,Petroleum,66,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),27,Liggett & Myers Tobacco,Branded Products,58,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),28,International Nickel,Nonferrous Metals and Other Mining,57,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),29,American Can,"Iron, Steel, and Heavy Industrial",57,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),30,American Car & Foundry,Mechanical Engineering,52,Yes,umsl:B-3,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),31,Procter & Gamble,Branded Products,51,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),32,Calumet & Hecla,Nonferrous Metals and Other Mining,51,Yes,mtu:MS-002,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),33,Prairie Oil & Gas,Petroleum,50,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),34,Western Electric,Electrical Engineering,47,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),35,Pennsylvania Steel,"Iron, Steel, and Heavy Industrial",43,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),36,P. Lorillard,Branded Products,42,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),37,Central Leather,Textiles and Leather,40,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),38,American Woolen,Textiles and Leather,40,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),39,National Lead,Nonferrous Metals and Other Mining,39,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),40,American Agricultural Chemical,Chemical,38,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),41,Virginia-Carolina Chemical,Chemical,38,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),42,Mexican Petroleum,Petroleum,37,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),43,American Locomotive,Mechanical Engineering,37,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),44,"U.S. Smelting, Refining & Mining",Nonferrous Metals and Other Mining,34,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),45,Corn Products Refining,Branded Products,33,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),46,Baldwin Locomotive,Mechanical Engineering,32,Yes,smu-degolyer:Mss-61,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),47,Pittsburgh Coal,Coal Mining,31,Yes,pitt:ais-2011-03,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),48,General Chemical,Chemical,30,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),49,Crucible Steel,"Iron, Steel, and Heavy Industrial",30,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),50,Texas Co. (Texaco),Petroleum,29,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),51,Republic Iron & Steel,"Iron, Steel, and Heavy Industrial",27,Yes,wrhs:MS4949 | wrhs:MS4950,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),52,Cudahy Packing,Branded Products,26,No,,1995 survived: False
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),53,Atlantic Refining,Petroleum,26,No,,1995 survived: True
+Hannah (1999) NBER / Schmitz (1995),1912,Market Cap ($M),54,Vacuum Oil,Petroleum,26,No,,1995 survived: False
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),1,United States Steel Corp.,SIC 33,2449.5,Yes,pitt:AIS-1991-06 | mnhs:990017351210104294 | erca:Acc-89-100,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),2,Standard Oil Co. of New Jersey,SIC 29,574.1,Yes,urn:taro:utexas.cah.00352,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),3,Bethlehem Steel Corp.,SIC 33,381.5,Yes,bmi:BethSteel-1978-2022 | pilot:bethlehem-steel-company-records-accession-1699-26f3b7,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),4,Armour & Co.,SIC 20,314.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),5,Swift & Co.,SIC 20,306.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),6,Midvale Steel & Ordnance Co.,SIC 33,270.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),7,International Harvester Co.,SIC 35,264.7,Yes,whs:999465618902121 | uky:2008ms006,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),8,E. I. du Pont de Nemours & Co.,SIC 28,263.3,Yes,hagley:early-dupont-company-records | hagley:dupont-0500-ii,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),9,United States Rubber Co.,SIC 30,257.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),10,Phelps Dodge Corp.,SIC 33,232.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),11,General Electric Co.,SIC 36,231.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),12,Anaconda Copper Corp.,SIC 33,225.8,Yes,mths:MC169 | umt:Mss-057 | buttesilve-buttean:1986-001-BAP001,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),13,American Smelting & Refining Co.,SIC 33,221.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),14,Standard Oil Co. of New York,SIC 29,204.3,Yes,urn:taro:utexas.cah.00352,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),15,Singer Manufacturing Co.,SIC 35,192.9,Yes,whs:US-Mss-AI,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),16,Ford Motor Co.,SIC 37,165.9,Yes,henryford:Acc-64-167-285 | henryford:RG-001,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),17,Westinghouse Electric & Manufacturing Co.,SIC 36,164.7,Yes,pilot:westinghouse-electric-corporation-records-432998,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),18,American Tobacco Co.,SIC 21,164.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),19,Jones & Laughlin Steel Co.,SIC 33,159.6,Yes,wrhs:MS4950,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),20,Union Carbide & Carbon Corp.,SIC 28,155.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),21,Weyerhaeuser Timber Co.,SIC 24,153.2,Yes,forest-history-society:2016-001 | mnhs:P930,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),22,B. F. Goodrich Co.,SIC 30,146.1,Yes,uakron:bf-goodrich-company-records,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),23,Central Leather Co.,SIC 31,145.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),24,Texas Co.,SIC 29,144.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),25,Pullman Co.,SIC 37,143.3,Yes,newberry:case-pullman | pilot:pullman-standard-railroad-car-manufacturing-company-personnel-records-07a46b,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),26,Gulf Oil Co.,SIC 29,142.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),27,Kennecott Copper Corp.,SIC 33,142.4,Yes,uutah:ACCN-1440,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),28,American Sugar Refining Co.,SIC 20,137.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),29,General Motors Corp.,SIC 37,133.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),30,American Can Co.,SIC 34,133.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),31,American Car & Foundry Co.,SIC 37,127.2,Yes,umsl:B-3,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),32,Standard Oil Co. of Indiana,SIC 29,126.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),33,Standard Oil Co. of California,SIC 29,126.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),34,American Woolen Co.,SIC 22,123.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),35,Magnolia Oil Co.,SIC 29,122.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),36,Western Electric Co.,SIC 36,122.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),37,Republic Iron & Steel Co.,SIC 33,122.3,Yes,wrhs:MS4949 | wrhs:MS4950,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),38,Lackawanna Steel Co.,SIC 33,117.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),39,Willys-Overland Co.,SIC 37,113.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),40,Corn Products Refining Co.,SIC 20,112.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),41,Liggett & Myers Tobacco Co.,SIC 21,111.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),42,Pure Oil Co.,SIC 29,110.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),43,Aluminum Co. of America,SIC 33,104.0,Yes,pilot:alcoa-a91cef | westerncar-nantaha:MSS-02-07,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),44,Wilson & Co.,SIC 20,102.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),45,Youngstown Sheet & Tube Co.,SIC 33,97.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),46,Colorado Fuel & Iron Co.,SIC 33,95.3,Yes,steelworks:cfi-steel-corporation-records,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),47,Virginia-Carolina Chemical Co.,SIC 28,94.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),48,Sinclair Oil & Refining Corp.,SIC 29,93.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),49,Morris & Co.,SIC 20,91.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),50,Crucible Steel Co. of America,SIC 33,90.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),51,"United States Smelting, Refining & Mining Co.",SIC 33,88.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),52,American Locomotive Works,SIC 37,84.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),53,Pan American Petroleum & Transport Co.,SIC 29,83.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),54,Goodyear Tire & Rubber Co.,SIC 30,82.5,Yes,uakron:goodyear-tire-rubber-company-records,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),55,American Agricultural Chemical Co.,SIC 28,82.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),56,Associated Oil Co.,SIC 29,80.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),57,International Paper Co.,SIC 26,77.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),58,Union Oil Co. of California,SIC 29,77.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),59,Vacuum Oil Co.,SIC 29,76.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),60,New Jersey Zinc Co.,SIC 33,75.0,Yes,pilot:new-jersey-zinc-company-records-67f4fe,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),61,United Shoe Machinery Corp.,SIC 35,74.1,Yes,si-nmah:AC-0277,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),62,Baldwin Locomotive Works,SIC 37,73.8,Yes,smu-degolyer:Mss-61,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),63,National Biscuit Co.,SIC 20,73.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),64,Deere & Co.,SIC 35,69.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),65,Studebaker Corp.,SIC 37,69.6,Yes,studebaker:corporate-archives,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),66,Cudahy Packing Co.,SIC 20,64.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),67,Eastman Kodak Co.,SIC 38,63.9,Yes,rochester:D.319 | university-kodakre:D-639,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),68,P. Lorillard Co.,SIC 21,63.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),69,International Nickel Co.,SIC 33,63.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),70,Procter & Gamble Co.,SIC 28,62.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),71,Atlantic Refining Co.,SIC 29,60.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),72,National Lead Co.,SIC 28,58.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),73,Inland Steel Co.,SIC 33,57.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),74,General Chemical Co.,SIC 28,56.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),75,United Motors Corp.,SIC 37,56.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),76,Distillers Securities Corp.,SIC 20,55.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),77,Allis-Chalmers Manufacturing Co.,SIC 35,54.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),78,Great Western Sugar Co.,SIC 20,54.0,Yes,csu:AGWS,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),79,Crane Co.,SIC 34,53.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),80,Midwest Refining Co.,SIC 29,52.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),81,Firestone Tire & Rubber Co.,SIC 30,51.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),82,Cuban American Sugar Co.,SIC 20,51.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),83,Maxwell Motor Co.,SIC 37,50.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),84,Dodge Brothers,SIC 37,50.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),85,Weirton Steel Co.,SIC 34,50.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),86,Borden's Condensed Milk Co.,SIC 20,47.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),87,United Drug Co.,SIC 28,47.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),88,Pierce Oil Corp.,SIC 29,46.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),89,La Belle Iron Works,SIC 33,46.5,Yes,ocpl:5718,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),90,American Brass Co.,SIC 34,46.1,Yes,uconn:1997-0996,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),91,Brier Hill Steel Co.,SIC 33,45.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),92,Cosden & Co.,SIC 29,45.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),93,American Cigar Co.,SIC 21,45.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),94,Endicott Johnson & Co.,SIC 31,45.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),95,Barrett Co.,SIC 28,44.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),96,Pressed Steel Car Co.,SIC 37,44.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),97,National Aniline & Chemical Co.,SIC 28,44.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),98,Westinghouse Air Brake Co.,SIC 37,44.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),99,American Hide & Leather Co.,SIC 31,43.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),100,Packard Motor Car Co.,SIC 37,43.6,Yes,studebaker:corporate-archives,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),101,United States Industrial Alcohol Co.,SIC 28,43.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),102,Railway Steel Spring Co.,SIC 37,43.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),103,Tide Water Oil Co.,SIC 29,42.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),104,American Cotton Oil Co.,SIC 20,42.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),105,Harbison-Walker Refractories Co.,SIC 32,42.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),106,Pacific Mills,SIC 22,42.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),107,Fisk Rubber Co.,SIC 30,41.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),108,E. Anheuser Brewing Association,SIC 20,41.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),109,American Writing Paper Co.,SIC 26,41.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),110,General Asphalt Co.,SIC 29,40.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),111,Quaker Oats Co.,SIC 20,40.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),112,M. A. Hanna & Co.,SIC 33,40.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),113,H. Koppers Co.,SIC 28,40.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),114,Trumbull Steel Co.,SIC 33,40.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),115,American Linseed Co.,SIC 28,39.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),116,Bemis Brothers Bag Co.,SIC 26,39.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),117,J. I. Case Threshing Machine Co.,SIC 35,39.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),118,American Steel Foundries,SIC 33,38.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),119,Pittsburgh Plate Glass Co.,SIC 32,38.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),120,National Enameling & Stamping Co.,SIC 34,38.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),121,Winchester Repeating Arms Co.,SIC 34,37.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),122,New York Shipbuilding Corp.,SIC 37,37.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),123,R. J. Reynolds Tobacco Co.,SIC 21,37.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),124,Niles-Bement-Pond Co.,SIC 35,37.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),125,International Shoe Co.,SIC 31,36.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),126,International Agricultural Corp.,SIC 28,36.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),127,General Cigar Co.,SIC 21,35.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),128,Semet-Solvay Co.,SIC 28,35.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),129,American Ice Co.,SIC 20,35.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),130,"Babcock & Wilcox, Ltd.",SIC 35,35.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),131,Hearst Publications,SIC 27,35.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),132,Shell Co. of California,SIC 29,35.0,Yes,pilot:shell-deer-park-historical-archives-collection-53484e,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),133,Standard Steel Car Co.,SIC 37,35.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),134,"Cluett, Peabody & Co.",SIC 23,34.9,Yes,hart-cluett-museum:cluett-peabody-company-records,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),135,Pittsburgh Steel Co.,SIC 33,34.7,Yes,ex-f-wv-wheeling-l:Ms2018-024,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),136,Fleischmann Co.,SIC 20,34.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),137,Curtis Publishing Co.,SIC 27,34.2,Yes,university-curtisp:Ms-Coll-51,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),138,Ingersoll-Rand Co.,SIC 35,34.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),139,California Packing Corp.,SIC 20,33.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),140,American Ship Building Co.,SIC 37,33.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),141,Scovill Manufacturing Co.,SIC 34,33.5,Yes,harvard-baker:scovill-mss59,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),142,Advance-Rumely Co.,SIC 35,33.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),143,Victor Talking Machine Co.,SIC 36,33.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),144,Hercules Powder Co.,SIC 28,32.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),145,General Petroleum Corp.,SIC 29,32.2,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),146,Woodward Iron Co.,SIC 33,32.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),147,United Dyewood Corp.,SIC 28,31.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),148,Worthington Pump & Machinery Corp.,SIC 35,31.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),149,Remington Typewriter Co.,SIC 35,31.6,Yes,hagley:resource-906 | umn-cbi:CBI-238,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),150,National Acme Co.,SIC 34,31.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),151,United States Cast Iron Pipe & Foundry,SIC 33,31.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),152,Newport News Shipbuilding & Dry Dock Co.,SIC 37,31.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),153,American Beet Sugar Co.,SIC 20,30.5,Yes,mnhs:990017331470104294,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),154,American Rolling Mill,SIC 33,30.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),155,Atlas Portland Cement Co.,SIC 32,30.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),156,Burroughs Adding Machine Co.,SIC 35,30.0,Yes,umn:cbi-90,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),157,Grasselli Chemical Co.,SIC 28,30.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),158,Great Northern Paper Co.,SIC 26,30.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),159,Royal Baking Powder Co.,SIC 20,30.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),160,American Thread Co.,SIC 22,29.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),161,Standard Milling Co.,SIC 20,29.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),162,Aetna Explosives Co.,SIC 28,29.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),163,Moline Plow Co.,SIC 35,28.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),164,American Metal Co.,SIC 33,28.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),165,West Virginia Pulp & Paper Co.,SIC 26,28.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),166,American Radiator Co.,SIC 34,28.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),167,Otis Elevator Co.,SIC 35,28.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),168,United Alloy Steel Corp.,SIC 33,28.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),169,Sloss-Sheffield Steel & Iron Co.,SIC 33,27.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),170,Booth Fisheries,SIC 20,27.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),171,Lehigh Portland Cement Co.,SIC 32,27.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),172,Emerson-Brantingham Co.,SIC 35,27.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),173,St. Joseph Lead Co.,SIC 33,27.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),174,Coca-Cola Co.,SIC 20,27.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),175,"Hart, Schaffner & Marx",SIC 23,26.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),176,Botany Worsted Mills,SIC 22,27.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),177,Utah-Idaho Sugar Co.,SIC 20,26.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),178,Curtiss Aeroplane & Motor Co.,SIC 37,26.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),179,Todd Shipyards Corp.,SIC 37,26.3,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),180,Atlas Powder Co.,SIC 28,26.1,Yes,hagley:atlas-powder,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),181,Standard Parts Co.,SIC 37,26.1,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),182,Pierce Arrow Motor Car Co.,SIC 37,26.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),183,"Libby, McNeill & Libby",SIC 20,26.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),184,Red River Lumber Co.,SIC 24,26.0,Yes,mnhs:990017295070104294,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),185,Continental Can Co.,SIC 34,25.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),186,Southern Cotton Oil Co.,SIC 20,25.9,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),187,White Motor Co.,SIC 37,25.5,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),188,H. J. Heinz Co.,SIC 20,25.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),189,Remington Arms-Union Metallic Cartridge Co.,SIC 34,25.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),190,Jos. Schlitz Beverage Co.,SIC 20,25.0,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),191,Sun Co.,SIC 29,25.0,Yes,hagley:sun-oil-company-historical,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),192,Owens Bottle Machine Corp.,SIC 32,24.9,Yes,utoledo:mss-200,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),193,Aeolian-Weber Piano & Pianola Co.,SIC 39,24.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),194,Long-Bell Lumber Co.,SIC 24,24.8,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),195,Electric Storage Battery Co.,SIC 36,24.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),196,National Cloak & Suit Co.,SIC 23,24.7,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),197,Ward Baking Co. of New York,SIC 20,24.6,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),198,Arlington Mills,SIC 22,24.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),199,Plymouth Cordage Co.,SIC 22,24.4,No,,
+Chandler (1990) Scale and Scope App. A,1917,Gross Assets ($M),200,E. W. Bliss Co.,SIC 35,24.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),1,United States Steel Corp.,SIC 33,2394.5,Yes,pitt:AIS-1991-06 | mnhs:990017351210104294 | erca:Acc-89-100,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),2,Standard Oil Co. (New Jersey),SIC 29,1770.9,Yes,urn:taro:utexas.cah.00352,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),3,General Motors Corp.,SIC 37,1315.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),4,International Paper & Power Co.,SIC 26,820.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),5,Standard Oil Co. (Indiana),SIC 29,801.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),6,Ford Motor Co.,SIC 37,781.9,Yes,henryford:Acc-64-167-285 | henryford:RG-001,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),7,Gulf Oil Corp. of Pennsylvania,SIC 29,761.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),8,Anaconda Copper Mining Co.,SIC 33,739.1,Yes,mths:MC169 | umt:Mss-057 | buttesilve-buttean:1986-001-BAP001 | uconn:1997-0996,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),9,Standard Oil Co. of New York,SIC 29,720.3,Yes,urn:taro:utexas.cah.00352,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),10,Bethlehem Steel Corp.,SIC 33,719.7,Yes,bmi:BethSteel-1978-2022 | pilot:bethlehem-steel-company-records-accession-1699-26f3b7,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),11,Shell Union Oil Corp.,SIC 29,676.9,Yes,pilot:shell-deer-park-historical-archives-collection-53484e,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),12,E. I. du Pont de Nemours & Co.,SIC 28,617.6,Yes,hagley:early-dupont-company-records | hagley:dupont-0500-ii,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),13,Standard Oil Co. of California,SIC 29,610.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),14,Texas Corp. (Texaco),SIC 29,581.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),15,General Electric Co.,SIC 36,493.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),16,Armour and Co. (Illinois),SIC 20,421.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),17,Sinclair Consolidated Oil Corp.,SIC 29,404.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),18,Allied Chemical & Dye Corp.,SIC 28,402.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),19,Union Oil Co. of California,SIC 29,394.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),20,International Harvester Co.,SIC 35,383.8,Yes,whs:999465618902121 | uky:2008ms006,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),21,"Western Electric Co., Ltd.",SIC 36,379.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),22,Union Carbide & Carbon Corp.,SIC 28,358.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),23,Pullman Inc.,SIC 37,532.2,Yes,newberry:case-pullman | pilot:pullman-standard-railroad-car-manufacturing-company-personnel-records-07a46b,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),24,Swift and Co.,SIC 20,321.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),25,Kennecott Copper Corp.,SIC 33,308.5,Yes,uutah:ACCN-1440,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),26,Republic Steel Corp.,SIC 33,308.5,Yes,wrhs:MS4949 | wrhs:MS4950,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),27,Phelps Dodge Corp.,SIC 33,285.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),28,American Tobacco Co.,SIC 21,277.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),29,Youngstown Sheet and Tube Co.,SIC 33,258.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),30,Koppers Co. of Delaware,SIC 28,250.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),31,Tide Water Associated Oil Co.,SIC 29,248.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),32,Westinghouse Electric & Manufacturing Co.,SIC 36,246.1,Yes,pilot:westinghouse-electric-corporation-records-432998,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),33,Aluminum Co. of America,SIC 33,242.9,Yes,pilot:alcoa-a91cef | westerncar-nantaha:MSS-02-07,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),34,Vacuum Oil Co.,SIC 29,240.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),35,American Smelting & Refining Co.,SIC 33,237.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),36,National Dairy Products Co.,SIC 20,233.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),37,Goodyear Tire and Rubber Co.,SIC 30,227.7,Yes,uakron:goodyear-tire-rubber-company-records,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),38,Jones & Laughlin Steel Corp.,SIC 33,219.5,Yes,wrhs:MS4950,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),39,Pure Oil Co.,SIC 29,216.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),40,Ohio Oil Co.,SIC 29,215.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),41,American Radiator & Standard Sanitary Corp.,SIC 34,215.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),42,Phillips Petroleum Co.,SIC 29,214.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),43,United States Rubber Co.,SIC 30,211.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),44,American Can Co.,SIC 34,198.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),45,Prairie Oil and Gas Co.,SIC 29,195.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),46,Borden Co.,SIC 20,188.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),47,Chrysler Corp.,SIC 37,184.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),48,Singer Manufacturing Co.,SIC 35,183.2,Yes,whs:US-Mss-AI,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),49,Continental Oil Co.,SIC 29,179.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),50,Liggett & Myers Tobacco Co.,SIC 21,174.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),51,Drug Inc.,SIC 28,171.1,Yes,si-nmah:AC-0772,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),52,Radio Corp. of America,SIC 36,168.5,Yes,hagley:Acc-2464-rca | whs:US-Mss-17AF,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),53,R. J. Reynolds Tobacco Co.,SIC 21,168.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),54,Eastman Kodak Co.,SIC 38,167.1,Yes,rochester:D.319 | university-kodakre:D-639,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),55,Atlantic Refining Co.,SIC 29,160.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),56,B. F. Goodrich Co.,SIC 30,159.0,Yes,uakron:bf-goodrich-company-records,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),57,National Steel Corp.,SIC 33,157.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),58,Procter & Gamble Co.,SIC 28,155.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),59,American Sugar Refining Co.,SIC 20,148.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),60,American Rolling Mill Co.,SIC 33,148.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),61,Firestone Tire & Rubber Co.,SIC 30,147.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),62,International Match Corp.,SIC 39,145.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),63,National Biscuit Co.,SIC 20,138.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),64,"General Theatres Equipment, Inc.",SIC 38,129.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),65,Corn Products Refining Co.,SIC 20,127.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),66,"Hearst Consolidated Publications, Inc.",SIC 27,124.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),67,Wheeling Steel Corp.,SIC 33,124.8,Yes,ex-f-wv-wheeling-l:Ms2018-024 | ocpl:5718,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),68,Crucible Steel Co. of America,SIC 33,122.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),69,Crane Co.,SIC 34,119.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),70,Studebaker Corp.,SIC 37,119.9,Yes,studebaker:corporate-archives,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),71,Deere and Co.,SIC 35,118.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),72,Crown Zellerbach Corp.,SIC 26,118.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),73,P. Lorillard Co.,SIC 21,111.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),74,International Shoe Co.,SIC 31,110.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),75,Long-Bell Lumber Corp.,SIC 24,108.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),76,American Car & Foundry Co.,SIC 37,106.9,Yes,umsl:B-3,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),77,American Woolen Co.,SIC 22,106.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),78,National Lead Co.,SIC 28,105.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),79,Inland Steel Co.,SIC 33,103.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),80,American Locomotive Co.,SIC 37,102.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),81,Baldwin Locomotive Works,SIC 37,100.1,Yes,smu-degolyer:Mss-61,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),82,Pittsburgh Plate Glass Co.,SIC 32,99.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),83,Minnesota & Ontario Paper Co.,SIC 26,98.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),84,Sun Oil Co.,SIC 29,94.1,Yes,hagley:sun-oil-company-historical,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),85,United Shoe Machinery Corp.,SIC 35,93.4,Yes,si-nmah:AC-0277,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),86,"American Metal Co., Ltd.",SIC 33,92.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),87,"Wilson and Co., Inc.",SIC 20,92.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),88,General American Tank Car Corp.,SIC 37,90.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),89,St. Regis Paper Co.,SIC 26,89.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),90,Great Western Sugar Co.,SIC 20,88.5,Yes,csu:AGWS,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),91,American Cyanamid Co.,SIC 28,87.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),92,Brown Co.,SIC 26,85.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),93,Richfield Oil Co. of California,SIC 29,85.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),94,Columbia Oil & Gasoline Corp.,SIC 29,83.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),95,Newport News Shipbuilding & Dry Dock Corp.,SIC 37,82.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),96,Continental Can Co.,SIC 34,82.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),97,"McKesson & Robbins, Inc.",SIC 28,82.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),98,Mid-Continent Petroleum Corp.,SIC 29,81.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),99,National Supply Co. of Delaware,SIC 35,81.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),100,Cuban Dominican Sugar Corp.,SIC 20,80.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),101,Pittsburgh Steel Co.,SIC 33,79.5,Yes,ex-f-wv-wheeling-l:Ms2018-024,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),102,United States Smelting Refining and Mining Co.,SIC 33,79.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),103,Interlake Iron Corp.,SIC 33,78.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),104,Colorado Fuel & Iron Co.,SIC 33,78.0,Yes,steelworks:cfi-steel-corporation-records,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),105,Curtis Publishing Co.,SIC 27,77.8,Yes,university-curtisp:Ms-Coll-51,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),106,Simmons Co.,SIC 25,76.6,Yes,pilot:simmons-company-records-c5dd51,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),107,California Packing Corp.,SIC 20,76.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),108,Allis-Chalmers Manufacturing Co.,SIC 35,75.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),109,American Agricultural Chemical Co.,SIC 28,74.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),110,Standard Brands Inc.,SIC 20,73.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),111,Cudahy Packing Co.,SIC 20,72.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),112,Packard Motor Car Co.,SIC 37,71.6,Yes,studebaker:corporate-archives,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),113,Westinghouse Air Brake Co.,SIC 37,70.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),114,General Foods Corp.,SIC 20,69.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),115,United States Gypsum Co.,SIC 32,69.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),116,City Ice and Fuel Co.,SIC 20,69.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),117,Colgate-Palmolive-Peet Co.,SIC 28,68.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),118,Remington Rand Corp.,SIC 35,68.4,Yes,hagley:resource-906 | umn-cbi:CBI-238,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),119,Standard Oil Co. of Ohio,SIC 29,68.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),120,Barnsdall Corp.,SIC 29,67.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),121,Cuban-American Sugar Co.,SIC 20,67.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),122,Curtiss-Wright Corp.,SIC 37,67.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),123,Pacific Mills,SIC 22,65.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),124,Bendix Aviation Corp.,SIC 37,65.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),125,American I. G. Chemical Corp.,SIC 28,65.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),126,Continental Baking Co.,SIC 20,65.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),127,"Libby, McNeill & Libby",SIC 20,64.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),128,Quaker Oats Co.,SIC 20,64.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),129,Wm. Wrigley Jr. Co.,SIC 20,63.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),130,"Mack Trucks, Inc.",SIC 37,62.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),131,Coca-Cola Co.,SIC 20,61.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),132,Gillette Safety Razor Co.,SIC 34,61.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),133,Armstrong Cork Co.,SIC 39,59.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),134,J. I. Case Co.,SIC 35,58.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),135,International Cement Corp.,SIC 32,57.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),136,West Virginia Pulp & Paper Co.,SIC 26,57.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),137,Fisk Rubber Co.,SIC 30,57.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),138,American Steel Foundries,SIC 34,57.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),139,Willys-Overland Co.,SIC 37,57.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),140,"General Mills, Inc.",SIC 20,56.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),141,"Cuban Cane Products Co., Inc.",SIC 20,56.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),142,Hudson Motor Car Co.,SIC 37,56.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),143,Otis Elevator Co.,SIC 35,55.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),144,Oliver Farm Equipment Co.,SIC 35,54.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),145,Nash Motor Co.,SIC 37,54.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),146,Caterpillar Tractor Co.,SIC 35,54.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),147,Pressed Steel Car Co.,SIC 37,54.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),148,Lehigh Portland Cement Co.,SIC 32,53.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),149,International Combustion Engineering Corp.,SIC 35,53.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),150,Rio Grande Oil Co. (Delaware),SIC 29,53.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),151,Deep Rock Oil Corp.,SIC 29,52.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),152,General Steel Castings Corp.,SIC 34,52.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),153,Harbison-Walker Refractories Co.,SIC 32,52.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),154,General Cable Corp.,SIC 33,52.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),155,National Cash Register Co.,SIC 35,52.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),156,Timken Roller Bearing Co.,SIC 35,50.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),157,Ingersoll-Rand Co.,SIC 35,50.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),158,White Motor Co.,SIC 37,49.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),159,Great Northern Paper Co.,SIC 26,49.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),160,Kimberly-Clark Corp.,SIC 26,49.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),161,Sherwin Williams Co.,SIC 28,48.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),162,Scovill Manufacturing Co.,SIC 34,48.2,Yes,harvard-baker:scovill-mss59,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),163,American Ice Co.,SIC 20,47.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),164,Owens-Illinois Glass Co.,SIC 32,46.3,Yes,utoledo:mss-200,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),165,General Asphalt Co.,SIC 29,46.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),166,Endicott Johnson Corp.,SIC 31,45.2,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),167,General Baking Co.,SIC 20,45.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),168,Columbian Carbon Co.,SIC 28,45.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),169,Red River Lumber Co.,SIC 24,44.1,Yes,mnhs:990017295070104294,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),170,Hercules Powder Co.,SIC 28,43.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),171,International Business Machines Corp.,SIC 35,43.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),172,"Wesson Oil and Snowdrift Co., Inc.",SIC 20,43.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),173,Johns-Manville Corp.,SIC 32,43.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),174,South Porto Rico Sugar Co.,SIC 20,42.9,Yes,uprrp:aacupr-CGu,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),175,Burroughs Adding Machine Co.,SIC 35,42.9,Yes,umn:cbi-90,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),176,United Aircraft and Transport Corp.,SIC 37,42.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),177,Davison Chemical Co.,SIC 28,42.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),178,Libbey-Owens-Ford Glass Co.,SIC 32,42.5,Yes,pilot:libbey-owens-ford-glass-company-records-16d0de,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),179,American Beet Sugar Co.,SIC 20,42.3,Yes,mnhs:990017331470104294,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),180,Ward Baking Corp.,SIC 20,42.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),181,Purity Bakeries Corp.,SIC 20,41.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),182,Briggs Manufacturing Co.,SIC 37,41.4,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),183,United States Pipe & Foundry Co.,SIC 34,41.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),184,Hammond Lumber Co.,SIC 24,40.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),185,St. Joseph Lead Co.,SIC 33,40.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),186,Gold Dust Corp.,SIC 20,40.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),187,Electric Storage Battery Co.,SIC 36,40.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),188,"Parke, Davis and Co.",SIC 28,40.4,Yes,si-nmah:AC-0001,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),189,Otis Steel Co.,SIC 33,39.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),190,Celanese Corp. of America,SIC 22,39.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),191,Underwood Elliott Fisher Co.,SIC 35,38.3,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),192,Virginia-Carolina Chemical Corp.,SIC 28,38.0,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),193,"Fairbanks, Morse and Co.",SIC 35,37.9,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),194,A. O. Smith,SIC 34,37.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),195,United States Tobacco Co.,SIC 21,36.8,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),196,"Riverside & Dan River Cotton Mills, Inc.",SIC 22,36.7,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),197,United States Industrial Alcohol Co.,SIC 28,36.6,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),198,Pickering Lumber Co.,SIC 24,36.5,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),199,Borg-Warner Corp.,SIC 37,36.1,No,,
+Chandler (1990) Scale and Scope App. A,1930,Gross Assets ($M),200,International Agricultural Corp.,SIC 28,36.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),1,Standard Oil Co. (New Jersey),SIC 29,3526.0,Yes,urn:taro:utexas.cah.00352,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),2,General Motors Corp.,SIC 37,2957.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),3,United States Steel Corp.,SIC 33,2534.9,Yes,pitt:AIS-1991-06 | mnhs:990017351210104294 | erca:Acc-89-100,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),4,Standard Oil Co. (Indiana),SIC 29,1500.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),5,"Socony-Vacuum Oil Co., Inc.",SIC 29,1443.0,Yes,urn:taro:utexas.cah.00352,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),6,Texas Co. (Texaco),SIC 29,1277.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),7,Gulf Oil Corp.,SIC 29,1191.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),8,E. I. du Pont de Nemours & Co.,SIC 28,1189.3,Yes,hagley:early-dupont-company-records | hagley:dupont-0500-ii,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),9,General Electric Co.,SIC 36,1177.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),10,Ford Motor Co.,SIC 37,1149.2,Yes,henryford:Acc-64-167-285 | henryford:RG-001,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),11,Standard Oil Co. of California,SIC 29,1074.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),12,Bethlehem Steel Corp.,SIC 33,1029.0,Yes,bmi:BethSteel-1978-2022 | pilot:bethlehem-steel-company-records-accession-1699-26f3b7,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),13,Cities Service Co.,SIC 29,991.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),14,Western Electric Co.,SIC 36,785.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),15,Union Carbide and Carbon Corp.,SIC 28,722.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),16,Sinclair Oil Corp.,SIC 29,710.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),17,Westinghouse Electric Corp.,SIC 36,693.6,Yes,pilot:westinghouse-electric-corporation-records-432998,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),18,American Tobacco Co.,SIC 21,686.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),19,International Harvester Co.,SIC 35,671.8,Yes,whs:999465618902121 | uky:2008ms006,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),20,Anaconda Copper Mining Co.,SIC 33,660.3,Yes,mths:MC169 | umt:Mss-057 | buttesilve-buttean:1986-001-BAP001 | uconn:1997-0996,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),21,Shell Union Oil Corp.,SIC 29,640.5,Yes,pilot:shell-deer-park-historical-archives-collection-53484e,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),22,Phillips Petroleum Corp.,SIC 29,579.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),23,Kennecott Copper Corp.,SIC 33,575.4,Yes,uutah:ACCN-1440,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),24,Chrysler Corp.,SIC 37,541.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),25,R. J. Reynolds Tobacco Co.,SIC 21,530.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),26,Swift & Co.,SIC 20,522.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),27,Aluminum Co. of America,SIC 33,503.6,Yes,pilot:alcoa-a91cef | westerncar-nantaha:MSS-02-07,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),28,Republic Steel Corp.,SIC 33,489.1,Yes,wrhs:MS4949 | wrhs:MS4950,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),29,Armour & Co. (Illinois),SIC 20,477.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),30,Liggett & Myers Tobacco Co.,SIC 21,425.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),31,Goodyear Tire & Rubber Co.,SIC 30,424.9,Yes,uakron:goodyear-tire-rubber-company-records,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),32,Eastman Kodak Co.,SIC 38,411.6,Yes,rochester:D.319 | university-kodakre:D-639,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),33,Atlantic Refining Co.,SIC 29,382.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),34,Jones & Laughlin Steel Corp.,SIC 33,379.1,Yes,wrhs:MS4950,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),35,United States Rubber Co.,SIC 30,348.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),36,Firestone Tire & Rubber Co.,SIC 30,344.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),37,"Schenley Industries, Inc.",SIC 20,341.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),38,Allied Chemical and Dye Corp.,SIC 28,338.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),39,National Steel Corp.,SIC 33,329.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),40,International Paper Co.,SIC 26,323.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),41,National Dairy Products Corp.,SIC 20,317.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),42,Procter & Gamble Co.,SIC 28,316.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),43,Armco Steel Corp.,SIC 33,316.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),44,Youngstown Sheet & Tube Co.,SIC 33,311.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),45,"Joseph E. Seagram & Sons, Inc.",SIC 20,301.0,Yes,hagley:resource-1313,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),46,Union Oil of California,SIC 29,298.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),47,Inland Steel Co.,SIC 33,292.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),48,American Smelting & Refining Co.,SIC 33,290.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),49,Tide Water Associated Oil Co.,SIC 29,287.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),50,"Anderson, Clayton",SIC 20,284.3,Yes,pilot:anderson-clayton-collection-dad47b,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),51,Sun Oil Co.,SIC 29,278.5,Yes,hagley:sun-oil-company-historical,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),52,American Can Co.,SIC 34,275.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),53,Phelps Dodge Corp.,SIC 33,274.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),54,Dow Chemical Co.,SIC 28,271.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),55,Pure Oil Co.,SIC 29,270.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),56,Continental Oil Co.,SIC 29,261.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),57,B. F. Goodrich Co.,SIC 30,261.7,Yes,uakron:bf-goodrich-company-records,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),58,Deere & Co.,SIC 35,257.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),59,Celanese Corp. of America,SIC 22,256.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),60,Allis-Chalmers Manufacturing Co.,SIC 35,253.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),61,Radio Corporation of America,SIC 36,248.2,Yes,hagley:Acc-2464-rca | whs:US-Mss-17AF,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),62,Borden Co.,SIC 20,242.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),63,International Business Machines Corp.,SIC 35,341.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),64,Standard Oil Co. (Ohio),SIC 29,237.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),65,Pittsburgh Plate Glass Co.,SIC 32,227.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),66,American Viscose Corp.,SIC 22,226.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),67,General Foods Corp.,SIC 20,222.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),68,Continental Can Co.,SIC 34,221.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),69,National Distillers Products,SIC 20,214.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),70,American Cyanamid Co.,SIC 28,212.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),71,Weyerhaeuser Timber Co.,SIC 24,210.1,Yes,forest-history-society:2016-001 | mnhs:P930,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),72,Singer Manufacturing Co.,SIC 35,209.1,Yes,whs:US-Mss-AI,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),73,Coca-Cola Co.,SIC 20,204.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),74,Ohio Oil Co.,SIC 29,203.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),75,Pullman Inc.,SIC 37,194.7,Yes,newberry:case-pullman | pilot:pullman-standard-railroad-car-manufacturing-company-personnel-records-07a46b,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),76,National Lead Co.,SIC 28,183.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),77,Owens-Illinois Glass Co.,SIC 32,180.2,Yes,utoledo:mss-200,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),78,Monsanto Chemical Co.,SIC 28,176.9,Yes,washu:lh-wua00131,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),79,Burlington Mills Corp.,SIC 22,176.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),80,American Car & Foundry Co.,SIC 37,174.8,Yes,umsl:B-3,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),81,Wheeling Steel Corp.,SIC 33,172.2,Yes,ex-f-wv-wheeling-l:Ms2018-024 | ocpl:5718,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),82,American Radiator & Sanitary Corp.,SIC 34,171.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),83,Skelly Oil Co.,SIC 29,169.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),84,"J. P. Stevens & Co., Inc.",SIC 22,164.4,Yes,athm:stevens-companies-business-records-historical,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),85,National Biscuit Co.,SIC 20,161.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),86,"Hearst Consolidated Publications, Inc.",SIC 27,161.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),87,St. Regis Paper Co.,SIC 26,157.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),88,Crown Zellerbach Corp.,SIC 26,155.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),89,Curtiss-Wright Corp.,SIC 37,155.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),90,"Wilson & Co., Inc.",SIC 20,154.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),91,Nash-Kelvinator,SIC 37,153.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),92,Borg-Warner Corp.,SIC 37,151.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),93,United States Gypsum Co.,SIC 32,150.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),94,General American Transportation Corp.,SIC 37,148.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),95,Caterpillar Tractor Co.,SIC 35,147.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),96,United Aircraft Corp.,SIC 37,147.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),97,Richfield Oil Corp.,SIC 29,146.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),98,National Cash Register,SIC 35,143.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),99,Crane Co.,SIC 34,142.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),100,Corn Products Refining Co.,SIC 20,139.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),101,Mid-Continent Petroleum Corp.,SIC 29,137.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),102,Sunray Oil Corp.,SIC 29,136.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),103,"Publicker Industries, Inc.",SIC 28,134.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),104,American Sugar Refining Co.,SIC 20,133.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),105,Studebaker Corp.,SIC 37,129.2,Yes,studebaker:corporate-archives,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),106,"United Merchants & Manufacturers, Inc.",SIC 22,128.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),107,Remington Rand Inc.,SIC 35,127.9,Yes,hagley:resource-906 | umn-cbi:CBI-238,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),108,Johns-Manville Corp.,SIC 32,127.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),109,"Koppers Co., Inc.",SIC 28,126.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),110,Boeing Airplane Co.,SIC 37,125.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),111,Kimberly-Clark Corp.,SIC 26,125.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),112,Kaiser-Frazer Corp.,SIC 37,124.9,Yes,ucb-bancroft:83-42c,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),113,General Mills,SIC 20,124.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),114,Bendix Aviation Corp.,SIC 37,123.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),115,Electric Auto-Lite Co.,SIC 37,122.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),116,Standard Brands Inc.,SIC 20,122.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),117,American Woolen Co.,SIC 22,122.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),118,"North American Aviation, Inc.",SIC 37,121.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),119,Cannon Mills Co.,SIC 22,120.1,Yes,duke:cannon,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),120,International Shoe Co.,SIC 31,117.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),121,Budd Co.,SIC 37,116.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),122,H. J. Heinz Co.,SIC 20,114.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),123,Reynolds Metal Co.,SIC 33,114.1,Yes,vmhc:Mss3 R3395a FA2,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),124,"Philip Morris & Co., Ltd., Inc.",SIC 21,113.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),125,"American Metal Co., Ltd.",SIC 33,112.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),126,Crucible Steel Co. of America,SIC 33,112.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),127,General Aniline & Film Corp.,SIC 28,110.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),128,Armstrong Cork Co.,SIC 39,109.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),129,Hudson Motor Car Co.,SIC 37,108.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),130,"Sterling Drug, Inc.",SIC 28,107.6,Yes,si-nmah:AC-0772,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),131,"McKesson & Robbins, Inc.",SIC 28,107.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),132,Packard Motor Car Co.,SIC 37,107.2,Yes,studebaker:corporate-archives,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),133,United Shoe Machinery Corp.,SIC 35,104.6,Yes,si-nmah:AC-0277,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),134,California Packing Co.,SIC 20,102.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),135,Colgate-Palmolive-Peet Co.,SIC 28,102.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),136,"Douglas Aircraft Co., Inc.",SIC 37,102.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),137,National Supply Co.,SIC 35,101.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),138,Sherwin-Williams Co.,SIC 28,101.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),139,Cudahy Packing Co.,SIC 20,98.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),140,Philco Corp.,SIC 36,96.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),141,P. Lorillard Co.,SIC 21,96.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),142,Ingersoll-Rand Co.,SIC 35,96.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),143,Baldwin Locomotive Works,SIC 37,94.7,Yes,smu-degolyer:Mss-61,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),144,"Air Reduction Co., Inc.",SIC 28,94.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),145,American Locomotive Co.,SIC 37,93.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),146,Food Machinery & Chemical Corp.,SIC 35,90.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),147,Avco Manufacturing Co.,SIC 36,89.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),148,Minnesota Mining & Manufacturing Co.,SIC 32,88.9,Yes,mnhs:990017351750104294,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),149,Westinghouse Air Brake Co.,SIC 37,88.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),150,Quaker Oats Co.,SIC 20,87.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),151,Archer-Daniels-Midland Co.,SIC 20,87.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),152,Johnson & Johnson,SIC 28,87.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),153,Anheuser-Busch,SIC 20,87.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),154,"Wesson Oil & Snowdrift Co., Inc.",SIC 20,86.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),155,Rexall Drug Inc.,SIC 28,86.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),156,Colorado Fuel & Iron Corp.,SIC 33,85.6,Yes,steelworks:cfi-steel-corporation-records,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),157,Hercules Powder Co.,SIC 28,85.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),158,American Home Products Corp.,SIC 28,84.5,Yes,saintjosep-wyethph:coll,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),159,Carnation Co.,SIC 20,82.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),160,Endicott Johnson Corp.,SIC 31,82.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),161,Libbey-Owens-Ford Glass Co.,SIC 32,82.2,Yes,pilot:libbey-owens-ford-glass-company-records-16d0de,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),162,"Libby, McNeill & Libby",SIC 20,82.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),163,"Willys-Overland Motors, Inc.",SIC 37,80.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),164,"Crown Cork & Seal Co., Inc.",SIC 24,80.5,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),165,Babcock & Wilcox Co.,SIC 35,79.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),166,Timken Roller Bearing Co.,SIC 35,78.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),167,"U.S. Smelting, Refining & Mining Co.",SIC 33,78.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),168,Gillette Safety Razor Co.,SIC 34,78.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),169,"Fairbanks, Morse & Co.",SIC 35,77.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),170,Champion Paper & Fibre Co.,SIC 26,76.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),171,American Brake Shoe Co.,SIC 33,76.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),172,J. I. Case Co.,SIC 35,76.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),173,Fruehauf Trailer Co.,SIC 37,76.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),174,West Virginia Pulp & Paper,SIC 26,75.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),175,Glidden Co.,SIC 28,75.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),176,Briggs Manufacturing Co.,SIC 37,74.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),177,Sperry Corp.,SIC 35,74.2,Yes,hagley:resource-906,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),178,Otis Elevator Co.,SIC 35,73.6,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),179,Lockheed Aircraft Corp.,SIC 37,73.3,Yes,umn-cbi:CBI-238,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),180,Oliver Corp.,SIC 35,73.2,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),181,Pacific Mills,SIC 22,72.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),182,Mack Trucks,SIC 37,72.7,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),183,Scovill Manufacturing Co.,SIC 34,72.1,Yes,harvard-baker:scovill-mss59,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),184,Worthington Pump & Machinery Corp.,SIC 35,72.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),185,"Time, Inc.",SIC 27,71.5,Yes,nyhs:MS3009,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),186,Pittsburgh Steel Co.,SIC 33,70.5,Yes,ex-f-wv-wheeling-l:Ms2018-024,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),187,"Dresser Industries, Inc.",SIC 35,69.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),188,General Tire & Rubber Co.,SIC 30,69.8,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),189,"Wm. Wrigley, Jr., Co.",SIC 20,69.1,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),190,Simmons Co.,SIC 25,68.9,Yes,pilot:simmons-company-records-c5dd51,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),191,Burroughs Adding Machine Co.,SIC 35,68.5,Yes,umn:cbi-90,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),192,Combustion Engineering-Superheater Inc.,SIC 35,68.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),193,Allegheny Ludlum Steel Corp.,SIC 33,68.4,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),194,Sylvania Electric Products Inc.,SIC 36,68.3,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),195,"Parke, Davis & Co.",SIC 28,68.1,Yes,si-nmah:AC-0001,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),196,Sharon Steel Corp.,SIC 33,67.9,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),197,Dana Corp.,SIC 37,67.9,Yes,utoledo:mss-242,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),198,Great Western Sugar Co.,SIC 20,67.2,Yes,csu:AGWS,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),199,Diamond Match Co.,SIC 39,67.0,No,,
+Chandler (1990) Scale and Scope App. A,1948,Gross Assets ($M),200,Abbott Laboratories,SIC 28,66.1,No,,
+Dow Jones Averages (1896-2026),1896,DJIA,,American Cotton Oil,DJIA,1896–1901,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJIA,,American Sugar Refining,DJIA,1896–1930,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJIA,,American Tobacco,DJIA,"1896–1899, 1924–1985",No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJIA,,Chicago Gas Light & Coke,DJIA,1896–1897,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJIA,,Distilling & Cattle Feeding,DJIA,1896–1899,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1896,DJIA,,General Electric,DJIA,"1896–1901, 1907–2018",No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1896,DJIA,,Laclede Gas,DJIA,1896–1899,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1896,DJIA,,National Lead,DJIA,1896–1916,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1896,DJIA,,North American Company,DJIA,1896–1901,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1896,DJIA,,"Tennessee Coal, Iron & Railroad",DJIA,1896–1907,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJIA,,U.S. Leather / Central Leather,DJIA,"1896–1905, 1912–1924",No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1896,DJIA,,U.S. Rubber,DJIA,1896–1928,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1901,DJIA,,Amalgamated Copper / Anaconda Copper,DJIA,"1901–1925, 1959–1976",Yes,mths:MC169 | umt:Mss-057 | buttesilve-buttean:1986-001-BAP001,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1901,DJIA,,American Car & Foundry (ACF),DJIA,1901–1928,Yes,umsl:B-3,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1901,DJIA,,American Smelting & Refining (ASARCO),DJIA,1901–1959,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1901,DJIA,,Colorado Fuel & Iron (CF&I),DJIA,"1901–1907, 1912–1915",Yes,steelworks:cfi-steel-corporation-records,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1897,DJIA,,Peoples Gas Light & Coke,DJIA,1897–1916,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1901,DJIA,,U.S. Steel (USX),DJIA,1901–1991,Yes,pitt:AIS-1991-06 | erca:Acc-89-100,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,American Beet Sugar (American Crystal Sugar),DJIA,1916–1920,Yes,mnhs:990017331470104294,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1916,DJIA,,American Can (Primerica),DJIA,1916–1991,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,American Locomotive (ALCO),DJIA,1916–1928,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,AT&T (Legacy / SBC),DJIA,"1916–1928, 1939–2015",No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1916,DJIA,,Baldwin Locomotive Works,DJIA,1916–1925,Yes,smu-degolyer:Mss-61,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,B.F. Goodrich,DJIA,"1916–1924, 1928–1930",Yes,uakron:bf-goodrich-company-records,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,Republic Iron & Steel (Republic Steel),DJIA,1916–1924,Yes,wrhs:MS4949,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,Studebaker,DJIA,1916–1925,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,Texas Company (Texaco),DJIA,1916–1997,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,Utah Copper,DJIA,1916–1924,Yes,uutah:ACCN-1440,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJIA,,Western Union,DJIA,1916–1928,Yes,si-nmah:AC-0205,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1916,DJIA,,Westinghouse Electric,DJIA,1916–1997,Yes,pilot:westinghouse-electric-corporation-records-432998,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1925,DJIA,,Allied Chemical & Dye / AlliedSignal,DJIA,1925–1999,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1915,DJIA,,General Motors,DJIA,"1915–1916, 1925–2009",No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1925,DJIA,,International Harvester (Navistar),DJIA,1925–1991,Yes,whs:999465618902121,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1925,DJIA,,Kennecott Copper,DJIA,1925–1928,Yes,uutah:ACCN-1440,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1924,DJIA,,Mack Trucks,DJIA,1924–1932,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1924,DJIA,,"Sears, Roebuck & Co.",DJIA,1924–1999,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1924,DJIA,,F.W. Woolworth,DJIA,1924–1997,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1928,DJIA,,Atlantic Refining (ARCO),DJIA,1928–1939,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1928,DJIA,,Bethlehem Steel,DJIA,1928–1997,Yes,bmi:BethSteel-1978-2022 | pilot:bethlehem-steel-company-records-accession-1699-26f3b7,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1928,DJIA,,Chrysler,DJIA,1928–1979,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1933,DJIA,,Corn Products Refining,DJIA,1933–1959,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1924,DJIA,,DuPont (E.I. du Pont de Nemours),DJIA,"1924–1925, 1935–2019",Yes,hagley:early-dupont-company-records | hagley:dupont-0500-ii,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1930,DJIA,,Eastman Kodak,DJIA,1930–2004,Yes,rochester:D.319 | university-kodakre:D-639,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1928,DJIA,,General Foods,DJIA,1928–1985,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1930,DJIA,,Goodyear Tire & Rubber,DJIA,1930–1999,Yes,uakron:goodyear-tire-rubber-company-records,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1932,DJIA,,IBM (Intl. Business Machines),DJIA,"1932–1939, 1979–present",No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1928,DJIA,,International Nickel (Inco),DJIA,1928–1987,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1930,DJIA,,Johns-Manville,DJIA,1930–1982,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1928,DJIA,,Nash Motors (Nash-Kelvinator),DJIA,1928–1939,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1934,DJIA,,National Distillers,DJIA,1934–1959,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1935,DJIA,,National Steel,DJIA,1935–1959,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1932,DJIA,,Procter & Gamble,DJIA,1932–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1930,DJIA,,Standard Oil of California (Chevron),DJIA,"1930–1999, 2008–present",No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1928,DJIA,,Standard Oil of New Jersey (ExxonMobil),DJIA,1928–2020,Yes,urn:taro:utexas.cah.00352,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1928,DJIA,,Union Carbide,DJIA,1928–1999,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1932,DJIA,,Loew's Inc. (MGM),DJIA,1932–1956,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1939,DJIA,,United Aircraft (United Technologies),DJIA,1939–2020,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1956,DJIA,,International Paper,DJIA,1956–2004,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1959,DJIA,,Alcoa (Aluminum Co. of America),DJIA,1959–2013,Yes,pilot:alcoa-a91cef,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1959,DJIA,,Owens-Illinois,DJIA,1959–1987,Yes,utoledo:mss-200,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1959,DJIA,,Swift & Company (Esmark),DJIA,1959–1979,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1976,DJIA,,3M (Minnesota Mining & Mfg.),DJIA,1976–present,Yes,mnhs:990017351750104294,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1979,DJIA,,Merck & Co.,DJIA,1979–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1982,DJIA,,American Express,DJIA,1982–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1985,DJIA,,McDonald's,DJIA,1985–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1985,DJIA,,Philip Morris (Altria),DJIA,1985–2008,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1987,DJIA,,Boeing,DJIA,1987–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1987,DJIA,,The Coca-Cola Company,DJIA,"1932–1935, 1987–present",No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1991,DJIA,,Caterpillar,DJIA,1991–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1991,DJIA,,JPMorgan Chase (J.P. Morgan),DJIA,1991–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1991,DJIA,,The Walt Disney Company,DJIA,1991–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJIA,,Hewlett-Packard,DJIA,1997–2013,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJIA,,Johnson & Johnson,DJIA,1997–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJIA,,Citigroup (Travelers Group),DJIA,1997–2009,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJIA,,Walmart,DJIA,1997–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1999,DJIA,,Home Depot,DJIA,1999–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1999,DJIA,,Intel,DJIA,1999–2024,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1999,DJIA,,Microsoft,DJIA,1999–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1999,DJIA,,Honeywell International,DJIA,"1999–2008, 2020–present",Yes,mnhs:990017294430104294,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2004,DJIA,,American International Group (AIG),DJIA,2004–2008,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2004,DJIA,,Pfizer,DJIA,2004–2020,Yes,wmich:RH-A-3149,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2004,DJIA,,Verizon Communications,DJIA,2004–2026,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2009,DJIA,,Cisco Systems,DJIA,2009–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2009,DJIA,,Travelers Companies,DJIA,2009–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2012,DJIA,,UnitedHealth Group,DJIA,2012–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2013,DJIA,,Goldman Sachs,DJIA,2013–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2013,DJIA,,Nike,DJIA,2013–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2013,DJIA,,Visa,DJIA,2013–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2015,DJIA,,Apple,DJIA,2015–present,Yes,stanford:M1007,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2020,DJIA,,Amgen,DJIA,2020–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2020,DJIA,,Salesforce,DJIA,2020–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2024,DJIA,,Amazon.com,DJIA,2024–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2024,DJIA,,NVIDIA,DJIA,2024–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2024,DJIA,,Sherwin-Williams,DJIA,2024–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2026,DJIA,,Alphabet,DJIA,2026–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1896,DJTA,,"Atchison, Topeka & Santa Fe Railway",DJTA,1896–1995,Yes,kshs:MS789 | uta:AR612 | urn:taro:houpub.00008,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJTA,,Atlantic Coast Line Railroad,DJTA,1916–1967,Yes,unc:04572,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Baltimore & Ohio Railroad,DJTA,1896–1963,Yes,psu:01429,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Chesapeake & Ohio Railway (Chessie System),DJTA,1896–1980,Yes,cohs:co-railway-archives,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,"Chicago, Burlington & Quincy Railroad",DJTA,"1896–1909, 1940–1970",Yes,newberry:cbq-887766 | mnhs:990087573520104294 | history-nebraska:RG1431-AM,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,"Chicago, Milwaukee & St. Paul (Milwaukee Road)",DJTA,1896–1928,Yes,umsl:B-6 | mpl:milwaukee-road-mrac,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1896,DJTA,,Chicago & North Western Railway,DJTA,"1896–1915, 1960–1985",Yes,newberry:2015-38,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,"Chicago, Rock Island & Pacific Railroad",DJTA,1896–1970,Yes,ou:WHC-M-703,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1896,DJTA,,Delaware & Hudson Company,DJTA,1896–1968,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,"Delaware, Lackawanna & Western Railroad",DJTA,1896–1960,Yes,syracuse:dlw-railroad-company | uakron:99-125,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Erie Railroad (Erie Lackawanna),DJTA,1896–1968,Yes,cchs-pa:erie-railroad | uakron:99-125,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1916,DJTA,,Great Northern Railway,DJTA,1916–1970,Yes,mnhs:990017351400104294,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Illinois Central Railroad (IC Industries),DJTA,1896–1986,Yes,newberry:IC,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Lake Shore & Michigan Southern Railway,DJTA,1896–1914,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1916,DJTA,,Lehigh Valley Railroad,DJTA,1916–1962,Yes,pasa:mg-274,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1896,DJTA,,Louisville & Nashville Railroad,DJTA,1896–1971,Yes,louisville:resource-253,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Missouri Pacific Railway,DJTA,1896–1915,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,New York Central Railroad (Penn Central),DJTA,1896–1970,Yes,psu:01710 | pasa:mg-286 | nypl-penncentral:MssCol-2372 | harvard-baker:bak00358,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1916,DJTA,,"New York, Chicago & St. Louis (Nickel Plate)",DJTA,1916–1945,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1907,DJTA,,"New York, New Haven & Hartford Railroad",DJTA,1907–1915,Yes,uconn:new-york-new-haven-hartford-railroad | uconn:1998-0177,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1916,DJTA,,Norfolk & Western Railway,DJTA,1916–1982,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Northern Pacific Railway,DJTA,1896–1970,Yes,mnhs:northern-pacific-railway | umt:Mss-128 | pilot:northern-pacific-railway-burlington-northern-railroad-amtrak-and-other-railroads-collection-e1caed,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Pennsylvania Railroad,DJTA,1896–1968,Yes,hagley:resource-905 | temple:SCRC416 | psu:01710 | pasa:mg-286,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1897,DJTA,,Reading Company,DJTA,1897–1928,Yes,hagley:resource-882,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1965,DJTA,,St. Louis-San Francisco Railway (Frisco),DJTA,1965–1980,Yes,shsmo:R0362,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Southern Pacific Company,DJTA,1896–1983,Yes,stanford:M1010 | csrm:MS10 | utep:MS077,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1926,DJTA,,Southern Railway,DJTA,1926–1982,Yes,ahc:MSS-1257,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1896,DJTA,,Union Pacific Railroad / Corp.,DJTA,1896–present,Yes,history-nebraska:RG3761-AM | unlv:MS-00397 | uwyo:00311,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1896,DJTA,,Wabash / Missouri-Kansas-Texas (Katy),DJTA,1896–1915,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1960,DJTA,,Canadian Pacific Railway,DJTA,1960–1970,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1970,DJTA,,Burlington Northern / BNSF Railway,DJTA,1970–2010,Yes,mnhs:990017351400104294 | mnhs:northern-pacific-railway | newberry:cbq-887766 | kshs:MS789 | shsmo:R0362 | pilot:northern-pacific-railway-burlington-northern-railroad-amtrak-and-other-railroads-collection-e1caed,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1970,DJTA,,Seaboard Coast Line Industries,DJTA,1970–1980,Yes,unc:04572 | louisville:resource-253,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1980,DJTA,,CSX Corporation,DJTA,1980–present,Yes,cohs:co-railway-archives | psu:01429 | unc:04572 | louisville:resource-253,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1982,DJTA,,Norfolk Southern Corporation,DJTA,1982–present,Yes,ahc:MSS-1257,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1987,DJTA,,Conrail (Consolidated Rail Corp.),DJTA,1987–1997,Yes,pasa:mg-286 | hagley:resource-905 | hagley:resource-882 | uakron:99-125 | pasa:mg-274,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),2012,DJTA,,Kansas City Southern,DJTA,2012–2021,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1970,DJTA,,Pan American World Airways (Pan Am),DJTA,1970–1991,Yes,umiami:ASM0341,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1970,DJTA,,Eastern Air Lines,DJTA,1970–1986,Yes,umiami:ASM0247,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1970,DJTA,,American Airlines (AMR Corp.),DJTA,1970–2024,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1970,DJTA,,Braniff International,DJTA,1970–1982,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1970,DJTA,,Delta Air Lines,DJTA,1970–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1970,DJTA,,Northwest Airlines,DJTA,1970–2005,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1970,DJTA,,Trans World Airlines (TWA),DJTA,1970–1988,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1970,DJTA,,United Airlines (UAL Corp.),DJTA,1970–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1970,DJTA,,Consolidated Freightways (Con-Way),DJTA,1970–2015,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1982,DJTA,,FedEx Corporation (Federal Express),DJTA,1982–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1982,DJTA,,Ryder System,DJTA,1982–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1984,DJTA,,Roadway Services / Yellow (YRC),DJTA,1984–2009,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1980,DJTA,,Leaseway / Overnite / Caliber Trucking,DJTA,1980–1996,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1985,DJTA,,Airborne Freight,DJTA,1985–2003,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1982,DJTA,,USAir / US Airways,DJTA,1982–2002,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1986,DJTA,,Southwest Airlines,DJTA,1986–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1990,DJTA,,Alaska Air Group,DJTA,1990–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1986,DJTA,,American President Companies (APL),DJTA,1986–1997,Yes,nps:SAFR-17200,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),2000,DJTA,,GATX Corp.,DJTA,2000–2012,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1992,DJTA,,Alexander & Baldwin / Matson,DJTA,1992–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1995,DJTA,,J.B. Hunt Transport Services,DJTA,1995–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2000,DJTA,,United Parcel Service (UPS),DJTA,2000–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1999,DJTA,,Continental Airlines,DJTA,1999–2010,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),2004,DJTA,,JetBlue Airways,DJTA,2004–2023,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2001,DJTA,,C.H. Robinson Worldwide,DJTA,2001–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2001,DJTA,,Expeditors International,DJTA,2001–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2004,DJTA,,Landstar System,DJTA,2004–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2003,DJTA,,Overseas Shipholding Group,DJTA,2003–2012,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),2014,DJTA,,Avis Budget Group,DJTA,2014–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2012,DJTA,,Kirby Corporation,DJTA,2012–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2020,DJTA,,Old Dominion Freight Line,DJTA,2020–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2022,DJTA,,"XPO, Inc.",DJTA,2022–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2024,DJTA,,FedEx Freight / Knight-Swift / Saia,DJTA,2024–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,AT&T (in DJUA 1929–1938),DJUA,1929–1938,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Western Union (in DJUA 1929–1938),DJUA,1929–1938,Yes,si-nmah:AC-0205,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,International Telephone & Telegraph (ITT),DJUA,1929–1938,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Standard Gas & Electric,DJUA,1929–1938,No,,Audited fate: bankrupt_liquidated
+Dow Jones Averages (1896-2026),1929,DJUA,,United Gas Improvement (UGI),DJUA,1929–1938,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Consolidated Edison (Consolidated Gas of NY),DJUA,1929–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,American Electric Power (American Gas & Electric),DJUA,1929–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Public Service Enterprise Group (PSEG / PSNJ),DJUA,1929–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Southern California Edison (Edison International),DJUA,1929–present,Yes,huntington:mssSCE,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Pacific Gas & Electric (PG&E),DJUA,1929–2019,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Commonwealth Edison / Exelon,DJUA,1929–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Commonwealth & Southern / Southern Company,DJUA,1929–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Columbia Gas & Electric (Columbia Energy),DJUA,1929–2000,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1929,DJUA,,Niagara Hudson / Niagara Mohawk Power,DJUA,1929–1997,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1938,DJUA,,Detroit Edison (DTE Energy),DJUA,1938–2005,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1938,DJUA,,Philadelphia Electric (PECO),DJUA,1938–2000,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1938,DJUA,,Peoples Gas (Peoples Energy),DJUA,1938–2000,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1929,DJUA,,North American Company / Union Electric,DJUA,1929–1968,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1938,DJUA,,Cleveland Electric Illuminating (Centerior),DJUA,1938–1997,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1929,DJUA,,Electric Power & Light / Houston Lighting (CenterPoint),DJUA,1929–2020,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Engineers Public Service / Panhandle Eastern,DJUA,1929–1996,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1929,DJUA,,American Water Works (1929–1938),DJUA,1929–1938,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1929,DJUA,,Electric Bond & Share,DJUA,1929–1938,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1929,DJUA,,Pacific Lighting (Pacific Enterprises),DJUA,1929–1938,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),1992,DJUA,,Duke Energy (Duke Power),DJUA,1992–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1994,DJUA,,NextEra Energy (FPL Group),DJUA,1994–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJUA,,Dominion Energy (Dominion Resources / VEPCO),DJUA,1997–present,Yes,lva:vi_vi00911,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJUA,,FirstEnergy (Ohio Edison),DJUA,1997–present,Yes,uakron:ohio-edison-company-records,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1998,DJUA,,PPL Corporation (Pennsylvania Power & Light),DJUA,1998–2014,Yes,hagley:ppl-1962 | hagley:ppl-predecessor-system-historical,Audited fate: active_independent
+Dow Jones Averages (1896-2026),1997,DJUA,,Williams Companies,DJUA,1997–2014,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2000,DJUA,,AES Corporation,DJUA,2000–2024,No,,Audited fate: merged_acquired
+Dow Jones Averages (1896-2026),2000,DJUA,,NiSource,DJUA,2000–2020,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2014,DJUA,,American Water Works,DJUA,2014–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2019,DJUA,,Sempra,DJUA,2019–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2020,DJUA,,Atmos Energy,DJUA,2020–present,No,,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2020,DJUA,,Xcel Energy (Public Service Co. of Colorado),DJUA,2020–present,Yes,dpl:WH1367,Audited fate: active_independent
+Dow Jones Averages (1896-2026),2024,DJUA,,Vistra Corp.,DJUA,2024–present,No,,Audited fate: active_independent
