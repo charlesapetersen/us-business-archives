@@ -3093,7 +3093,7 @@
  var totN = tiers.reduce(function(a, t){ return a + t.total; }, 0);
  var avg = totN ? +(100 * totM / totN).toFixed(1) : 0;
  var scaleMax = Math.ceil(Math.max(22, Math.max.apply(null, tiers.map(function(t){ return t.pct; }))) / 5) * 5;
- var W = 860, H = 290, pL = 52, pR = 132, pT = 36, pB = 56, plotW = W - pL - pR, plotH = H - pT - pB;
+ var W = 860, H = 290, pL = 52, pR = 26, pT = 36, pB = 56, plotW = W - pL - pR, plotH = H - pT - pB;
  var yAt = function(v){ return pT + (1 - v / scaleMax) * plotH; };
  var step = scaleMax <= 25 ? 5 : 10, grid = '';
  for (var t = 0; t <= scaleMax; t += step){
@@ -3101,9 +3101,6 @@
  grid += '<line x1="' + pL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - pR) + '" y2="' + gy.toFixed(1) + '" stroke="' + (t === 0 ? '#242424' : '#d9d3c7') + '" stroke-width="' + (t === 0 ? 1.5 : 1) + '"/>'
  + '<text x="' + (pL - 8) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" font-size="10.5" fill="#666666">' + t + '%</text>';
  }
- var avgY = yAt(avg);
- var avgLine = '<line x1="' + pL + '" y1="' + avgY.toFixed(1) + '" x2="' + (W - pR) + '" y2="' + avgY.toFixed(1) + '" stroke="#2da0e0" stroke-width="1.6" stroke-dasharray="5,3"/>'
- + '<text x="' + (W - pR + 8) + '" y="' + (avgY + 3.5).toFixed(1) + '" text-anchor="start" font-size="10.5" font-weight="700" fill="#1d7fb8">' + (isCh ? 'Top-200 avg: ' : 'Top-500 avg: ') + avg.toFixed(1) + '%</text>';
  var cols = ['#ce4f25', '#d87a58', '#5c5851', '#8a847a'];
  var slotW = plotW / tiers.length, barW = Math.min(110, slotW * 0.52);
  var cidsByBar = isCh
@@ -3119,7 +3116,7 @@
  + '<text x="' + cx.toFixed(1) + '" y="' + (yb + 37).toFixed(1) + '" text-anchor="middle" font-size="10.5" fill="#666666">(' + nf(tr.matched) + ' / ' + nf(tr.total) + ')</text></g>';
  }).join('');
  var tierWrap = document.getElementById('af-tiers-svg');
- tierWrap.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Size-tier gradient of archival preservation">' + grid + bars + avgLine + '</svg>';
+ tierWrap.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Size-tier gradient of archival preservation">' + grid + bars + '</svg>';
  [].forEach.call(tierWrap.querySelectorAll('.af-click'), function(g){
  var i = +g.getAttribute('data-ti');
  var go = function(){ filterByAFIds((isCh ? 'Chandler ' + CH_TIERS[s4Period] + ' ' : 'Top-500 ') + tiers[i].label, cidsByBar[i]); };
@@ -3786,8 +3783,21 @@
  renderCliffToggles(); renderCliff(); renderDow(); renderSectorPres(); renderTiers(); renderNeoliberal();
  })();
 
+ function countOut(ev){
+ if (ev.type === 'auxclick' && ev.button !== 1) return;
+ var a = ev.target.closest && ev.target.closest('a[href^="http"]');
+ if (!a || a.host === location.host || !window.goatcounter || !goatcounter.count) return;
+ var li = a.closest('li[data-i]');
+ goatcounter.count({path: 'out/' + (li ? li.getAttribute('data-i') : a.hostname + a.pathname),
+ title: a.textContent.trim(), event: true});
+ }
+ document.addEventListener('click', countOut);
+ document.addEventListener('auxclick', countOut);
+
  fitting(); apply(); reveal(location.hash);
 })();
 </script>
+<script data-goatcounter="https://us-business-history.goatcounter.com/count"
+ async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
