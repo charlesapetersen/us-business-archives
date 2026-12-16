@@ -780,7 +780,6 @@ cids.forEach(function(c){ var k = typeof c === 'number' ? IDS[c] : c; if (k) mp[
 afIds = {label: label, ids: mp};
 }
 run();
-if (afIds){ var t = document.getElementById('bar'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'}); }
 }
 var fnSel = {}, fnPills = [].slice.call(document.querySelectorAll('#fn-row .fn-pill'));
 function fnKeys(){ return Object.keys(fnSel); }
@@ -797,7 +796,6 @@ if (!AF_SECS[key]) return;
 if (AF_SECS[key][1].length === 1){ var sk = AF_SECS[key][1][0]; ind = (ind === sk) ? '' : sk; afSec = ''; }
 else { afSec = (afSec === key) ? '' : key; ind = ''; }
 run();
-if (ind || afSec){ var t = document.getElementById('bar'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'}); }
 }
 var opst = '', reach = null, kind = '', rtype = '', inst = -1;
 var place = '', sortBy = 'title', depthMode = 'prob', repoMetric = 'collections', sectorMetric = 'feet', flowMetric = 'collections';
@@ -2586,7 +2584,6 @@ ind = ''; afSec = '';
 afIds = {label: 'Collection: ' + ttl, ids: mp, from: 'feet', cid: cid};
 run();
 revealSingleMatch(k);
-var t = document.getElementById('bar'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'});
 return;
 }
 var tailEl = ev.target && ev.target.closest ? ev.target.closest('.seg-tail') : null;
@@ -2599,7 +2596,6 @@ var mp2 = Object.create(null); cids.forEach(function(c){ mp2[c] = 1; });
 ind = ''; afSec = '';
 afIds = {label: SUBJ[tk] + ': ' + nf(cids.length) + ' smaller ' + (cids.length === 1 ? 'collection' : 'collections'), ids: mp2, from: 'feet', tail: tk};
 run();
-var t2 = document.getElementById('bar'); if (t2) t2.scrollIntoView({behavior: 'smooth', block: 'start'});
 return;
 }
 if (afIds && afIds.from === 'feet') afIds = null;
@@ -3578,7 +3574,6 @@ if (per === pid && depthMode === pm){ per = ''; run(); return; }
 setDepth(pm);
 per = pid;
 run();
-var t = document.getElementById('bar'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'});
 };
 el.addEventListener('click', go);
 el.addEventListener('keydown', function(ev){ if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); go(); } });
